@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学年別 算数・数学アプリ</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 1.2em;
+    }
+    #question, #result, #steps {
+      margin-top: 20px;
+      font-size: 1.3em;
+    }
+    input {
+      font-size: 1.2em;
+      padding: 5px;
+      text-align: center;
+      width: 100px;
+    }
+  </style>
+</head>
+<body>
+  <h1>学年別 算数・数学アプリ</h1>
+  <div id="grade-select">
+    <p>あなたは何年生ですか？</p>
+    <p>中1は７年生、中2は８年生、中3は9年生です</p>
+    <div id="grade-buttons"></div>
+  </div>
+
+  <div id="quiz" style="display:none;">
+    <div id="question"></div>
+    <input type="number" id="answer" placeholder="答え">
+    <br>
+    <button id="check-btn">答える</button>
+    <button id="skip-btn">わからない</button>
+    <div id="result"></div>
+    <div id="steps"></divcyyu
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
